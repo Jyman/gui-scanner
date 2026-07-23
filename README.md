@@ -6,6 +6,8 @@
 ![Python](https://img.shields.io/badge/python-3.12+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+**中文** · [English](README.en.md)
+
 ---
 
 ## 截图
